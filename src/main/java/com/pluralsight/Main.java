@@ -4,6 +4,8 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        try{
+
         Scanner scanner = new Scanner(System.in);
         String[] favoriteQuotes = new String[10];
 
@@ -19,10 +21,11 @@ public class Main {
         favoriteQuotes[9] = "In the middle of difficulty lies opportunity.";
 
 
-        System.out.print("Enter number between 1 and 10: ");
+        System.out.print("Enter number between 1 and 10 to display quote: ");
         int number = scanner.nextInt();
+        scanner.nextLine();
 
-        System.out.println(favoriteQuotes[number -1]); //numbers sub 1 because array starts at zero, if they put "1" its at index 0.
-
+        System.out.println(favoriteQuotes[number - 1]); //numbers sub 1 because array starts at zero, if they put "1" its at index 0.
     }
+
 }
