@@ -22,5 +22,7 @@ public class Main {
         System.out.print("Enter number between 1 and 10: ");
         int number = scanner.nextInt();
 
+        System.out.println(favoriteQuotes[number -1]); //numbers sub 1 because array starts at zero, if they put "1" its at index 0.
+
     }
 }
